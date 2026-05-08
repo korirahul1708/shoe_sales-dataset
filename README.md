@@ -27,6 +27,9 @@ Formatting columns
 
 Data transformation
 
+## 📸 Dashboard Screenshot
+
+![Dashboard Screenshot](Screenshot 2026-05-08 165837.png)
 
 
 
